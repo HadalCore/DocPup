@@ -1,0 +1,603 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D8A7C350063403D8E52ED42 /* AppRootState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 013BF75B9AEC48BAA6ABFA76 /* AppRootState.swift */; };
+		299C302028F94FA6B5672BCB /* SectionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19656D7B70874F1496C81C1C /* SectionCard.swift */; };
+		F10001F10001F10001F10002 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10001F10001F10001F10001 /* AppColors.swift */; };
+		F10001F10001F10001F10004 /* AppSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10001F10001F10001F10003 /* AppSpacing.swift */; };
+		F10001F10001F10001F10006 /* InfoPill.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10001F10001F10001F10005 /* InfoPill.swift */; };
+		F10001F10001F10001F10008 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10001F10001F10001F10007 /* PrimaryButton.swift */; };
+		3720DF4D1E694B89AD830471 /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C44BD474EE094FFCA9AB35A0 /* Pet.swift */; };
+		28620352DF8B4DB3AB37433B /* PetDetailSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF5F6CF3BBA14CE19BBE57C5 /* PetDetailSection.swift */; };
+		3BFD1A691F9D472EBA122274 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788D70DCFE3244B2A35DAEFE /* OnboardingView.swift */; };
+		57F035AF574749D485FDD0E4 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92BE82D2368440939AC24C1D /* HomeView.swift */; };
+		5B9E0D6DB5E14C6CBEDA2124 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFACE473FEE43D7B1EB3DCE /* PaywallView.swift */; };
+		5CD53C52A74A4D9EA45AB3B7 /* PetIDCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8F8232FDA974B08BD43BA42 /* PetIDCardView.swift */; };
+		6CA685906AC243A883683E7B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D73BD7FBF8CA4591A52BD27D /* Assets.xcassets */; };
+		7A8F41341FB843F080993A6B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF5AC7A00114AA1A1BF4630 /* RootView.swift */; };
+		B0CDE1F3652B4103856C2DAA /* DocPupApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43A34DE415A49939076E25C /* DocPupApp.swift */; };
+		C5AF8FABE662449D8EBA0623 /* PetDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72B1114109B48F09458A828 /* PetDetailView.swift */; };
+		DFB09BE6666044ABB35A3964 /* MockPetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD442ED32DE348CE9CCC30E8 /* MockPetService.swift */; };
+		E00B153772334BD88316CC48 /* CardContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2075127699472485D0AB44 /* CardContainer.swift */; };
+		EE0100000000000000000002 /* PetFormViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0100000000000000000001 /* PetFormViewModel.swift */; };
+		EE0100000000000000000012 /* PetFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0100000000000000000011 /* PetFormView.swift */; };
+		EE0100000000000000000022 /* AddPetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0100000000000000000021 /* AddPetView.swift */; };
+		EE0100000000000000000032 /* EditPetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0100000000000000000031 /* EditPetView.swift */; };
+		AA1000000000000000000002 /* VaccinationRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000001 /* VaccinationRecord.swift */; };
+		AA1000000000000000000012 /* VetContact.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000011 /* VetContact.swift */; };
+		AA1000000000000000000022 /* PetMedicalHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000021 /* PetMedicalHubView.swift */; };
+		AA1000000000000000000032 /* AddVaccinationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000031 /* AddVaccinationView.swift */; };
+		AA1000000000000000000042 /* PetCareTeamView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000041 /* PetCareTeamView.swift */; };
+		AA1000000000000000000052 /* AddVetContactView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1000000000000000000051 /* AddVetContactView.swift */; };
+		BB11PDF00000000000000002 /* PetPDFExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB11PDF00000000000000001 /* PetPDFExportService.swift */; };
+		BB11ACT00000000000000002 /* ActivityShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB11ACT00000000000000001 /* ActivityShareSheet.swift */; };
+		BB11EXP00000000000000002 /* PetExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB11EXP00000000000000001 /* PetExportView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		013BF75B9AEC48BAA6ABFA76 /* AppRootState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootState.swift; sourceTree = "<group>"; };
+		19656D7B70874F1496C81C1C /* SectionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionCard.swift; sourceTree = "<group>"; };
+		788D70DCFE3244B2A35DAEFE /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		7A2075127699472485D0AB44 /* CardContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardContainer.swift; sourceTree = "<group>"; };
+		F10001F10001F10001F10001 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		F10001F10001F10001F10003 /* AppSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSpacing.swift; sourceTree = "<group>"; };
+		F10001F10001F10001F10005 /* InfoPill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoPill.swift; sourceTree = "<group>"; };
+		F10001F10001F10001F10007 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		92BE82D2368440939AC24C1D /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		9A1DD5D6567E44D1A422CDEB /* DocPup.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DocPup.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B72B1114109B48F09458A828 /* PetDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailView.swift; sourceTree = "<group>"; };
+		C44BD474EE094FFCA9AB35A0 /* Pet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet.swift; sourceTree = "<group>"; };
+		AF5F6CF3BBA14CE19BBE57C5 /* PetDetailSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailSection.swift; sourceTree = "<group>"; };
+		CD442ED32DE348CE9CCC30E8 /* MockPetService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPetService.swift; sourceTree = "<group>"; };
+		D43A34DE415A49939076E25C /* DocPupApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocPupApp.swift; sourceTree = "<group>"; };
+		D73BD7FBF8CA4591A52BD27D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E8F8232FDA974B08BD43BA42 /* PetIDCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetIDCardView.swift; sourceTree = "<group>"; };
+		FAFACE473FEE43D7B1EB3DCE /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		FEF5AC7A00114AA1A1BF4630 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		EE0100000000000000000001 /* PetFormViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetFormViewModel.swift; sourceTree = "<group>"; };
+		EE0100000000000000000011 /* PetFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetFormView.swift; sourceTree = "<group>"; };
+		EE0100000000000000000021 /* AddPetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPetView.swift; sourceTree = "<group>"; };
+		EE0100000000000000000031 /* EditPetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditPetView.swift; sourceTree = "<group>"; };
+		AA1000000000000000000001 /* VaccinationRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaccinationRecord.swift; sourceTree = "<group>"; };
+		AA1000000000000000000011 /* VetContact.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VetContact.swift; sourceTree = "<group>"; };
+		AA1000000000000000000021 /* PetMedicalHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetMedicalHubView.swift; sourceTree = "<group>"; };
+		AA1000000000000000000031 /* AddVaccinationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVaccinationView.swift; sourceTree = "<group>"; };
+		AA1000000000000000000041 /* PetCareTeamView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetCareTeamView.swift; sourceTree = "<group>"; };
+		AA1000000000000000000051 /* AddVetContactView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVetContactView.swift; sourceTree = "<group>"; };
+		BB11PDF00000000000000001 /* PetPDFExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetPDFExportService.swift; sourceTree = "<group>"; };
+		BB11ACT00000000000000001 /* ActivityShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityShareSheet.swift; sourceTree = "<group>"; };
+		BB11EXP00000000000000001 /* PetExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetExportView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4D81B2DB2D0B4F3BA015007F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04032AF9704D486589E743B9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C44BD474EE094FFCA9AB35A0 /* Pet.swift */,
+				AF5F6CF3BBA14CE19BBE57C5 /* PetDetailSection.swift */,
+				AA1000000000000000000001 /* VaccinationRecord.swift */,
+				AA1000000000000000000011 /* VetContact.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		154FB7293F18499FB19C92F4 /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				FAFACE473FEE43D7B1EB3DCE /* PaywallView.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		1555C4CD64CE4928A0F45DD6 /* PetDetail */ = {
+			isa = PBXGroup;
+			children = (
+				B72B1114109B48F09458A828 /* PetDetailView.swift */,
+			);
+			path = PetDetail;
+			sourceTree = "<group>";
+		};
+		4BD2582819BC405DBBEC422E /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F10001F10001F10001F10000 /* DesignSystem */,
+				C789A171EF9E497194B2E564 /* Components */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		F10001F10001F10001F10000 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				F10001F10001F10001F10001 /* AppColors.swift */,
+				F10001F10001F10001F10003 /* AppSpacing.swift */,
+				F10001F10001F10001F10005 /* InfoPill.swift */,
+				F10001F10001F10001F10007 /* PrimaryButton.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		C789A171EF9E497194B2E564 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				7A2075127699472485D0AB44 /* CardContainer.swift */,
+				E8F8232FDA974B08BD43BA42 /* PetIDCardView.swift */,
+				19656D7B70874F1496C81C1C /* SectionCard.swift */,
+				BB11ACT00000000000000001 /* ActivityShareSheet.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		5D2ECB16A89F4CD58E052871 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CD442ED32DE348CE9CCC30E8 /* MockPetService.swift */,
+				BB11PDF00000000000000100 /* PDF */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		BB11PDF00000000000000100 /* PDF */ = {
+			isa = PBXGroup;
+			children = (
+				BB11PDF00000000000000001 /* PetPDFExportService.swift */,
+			);
+			path = PDF;
+			sourceTree = "<group>";
+		};
+		5D69B43CA4D34CC3B152AD9C /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				92BE82D2368440939AC24C1D /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A324296626294EBA9BBD1434 /* DocPup */ = {
+			isa = PBXGroup;
+			children = (
+				A3557B13F93E470AA2B80725 /* App */,
+				A52757F4E17345C6A0847FCA /* Core */,
+				04032AF9704D486589E743B9 /* Models */,
+				5D2ECB16A89F4CD58E052871 /* Services */,
+				4BD2582819BC405DBBEC422E /* UI */,
+				D12367662C4F41B392756373 /* Features */,
+				D73BD7FBF8CA4591A52BD27D /* Assets.xcassets */,
+			);
+			path = DocPup;
+			sourceTree = "<group>";
+		};
+		A3557B13F93E470AA2B80725 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D43A34DE415A49939076E25C /* DocPupApp.swift */,
+				FEF5AC7A00114AA1A1BF4630 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A52757F4E17345C6A0847FCA /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				013BF75B9AEC48BAA6ABFA76 /* AppRootState.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C33142EAF577416C88A38817 = {
+			isa = PBXGroup;
+			children = (
+				A324296626294EBA9BBD1434 /* DocPup */,
+				CD10FA754A394834A91044C3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CD10FA754A394834A91044C3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9A1DD5D6567E44D1A422CDEB /* DocPup.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D12367662C4F41B392756373 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				5D69B43CA4D34CC3B152AD9C /* Home */,
+				1555C4CD64CE4928A0F45DD6 /* PetDetail */,
+				AA1000000000000000000100 /* PetMedical */,
+				AA1000000000000000000200 /* PetCareTeam */,
+				BB11EXP00000000000000100 /* PetExport */,
+				EE0100000000000000000100 /* PetForm */,
+				EE0100000000000000000200 /* AddPet */,
+				EE0100000000000000000300 /* EditPet */,
+				F6EE73F39DBC44A18A911950 /* Onboarding */,
+				154FB7293F18499FB19C92F4 /* Paywall */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		BB11EXP00000000000000100 /* PetExport */ = {
+			isa = PBXGroup;
+			children = (
+				BB11EXP00000000000000001 /* PetExportView.swift */,
+			);
+			path = PetExport;
+			sourceTree = "<group>";
+		};
+		AA1000000000000000000100 /* PetMedical */ = {
+			isa = PBXGroup;
+			children = (
+				AA1000000000000000000021 /* PetMedicalHubView.swift */,
+				AA1000000000000000000031 /* AddVaccinationView.swift */,
+			);
+			path = PetMedical;
+			sourceTree = "<group>";
+		};
+		AA1000000000000000000200 /* PetCareTeam */ = {
+			isa = PBXGroup;
+			children = (
+				AA1000000000000000000041 /* PetCareTeamView.swift */,
+				AA1000000000000000000051 /* AddVetContactView.swift */,
+			);
+			path = PetCareTeam;
+			sourceTree = "<group>";
+		};
+		EE0100000000000000000100 /* PetForm */ = {
+			isa = PBXGroup;
+			children = (
+				EE0100000000000000000001 /* PetFormViewModel.swift */,
+				EE0100000000000000000011 /* PetFormView.swift */,
+			);
+			path = PetForm;
+			sourceTree = "<group>";
+		};
+		EE0100000000000000000200 /* AddPet */ = {
+			isa = PBXGroup;
+			children = (
+				EE0100000000000000000021 /* AddPetView.swift */,
+			);
+			path = AddPet;
+			sourceTree = "<group>";
+		};
+		EE0100000000000000000300 /* EditPet */ = {
+			isa = PBXGroup;
+			children = (
+				EE0100000000000000000031 /* EditPetView.swift */,
+			);
+			path = EditPet;
+			sourceTree = "<group>";
+		};
+		F6EE73F39DBC44A18A911950 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				788D70DCFE3244B2A35DAEFE /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2694A222F2F34E0EA5FEFEED /* DocPup */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD67E9339F40470ABE30444E /* Build configuration list for PBXNativeTarget "DocPup" */;
+			buildPhases = (
+				70F650FFFB3C4D37BF152A78 /* Sources */,
+				4D81B2DB2D0B4F3BA015007F /* Frameworks */,
+				90094CC8704A47C997E20425 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DocPup;
+			productName = DocPup;
+			productReference = 9A1DD5D6567E44D1A422CDEB /* DocPup.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD9186860C184F8F8EC6DB59 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					2694A222F2F34E0EA5FEFEED = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 65A39E6A6F1B46249B1F2B88 /* Build configuration list for PBXProject "DocPup" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C33142EAF577416C88A38817;
+			productRefGroup = CD10FA754A394834A91044C3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2694A222F2F34E0EA5FEFEED /* DocPup */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		90094CC8704A47C997E20425 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6CA685906AC243A883683E7B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		70F650FFFB3C4D37BF152A78 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0CDE1F3652B4103856C2DAA /* DocPupApp.swift in Sources */,
+				7A8F41341FB843F080993A6B /* RootView.swift in Sources */,
+				0D8A7C350063403D8E52ED42 /* AppRootState.swift in Sources */,
+				F10001F10001F10001F10002 /* AppColors.swift in Sources */,
+				F10001F10001F10001F10004 /* AppSpacing.swift in Sources */,
+				F10001F10001F10001F10006 /* InfoPill.swift in Sources */,
+				F10001F10001F10001F10008 /* PrimaryButton.swift in Sources */,
+				3720DF4D1E694B89AD830471 /* Pet.swift in Sources */,
+				28620352DF8B4DB3AB37433B /* PetDetailSection.swift in Sources */,
+				AA1000000000000000000002 /* VaccinationRecord.swift in Sources */,
+				AA1000000000000000000012 /* VetContact.swift in Sources */,
+				DFB09BE6666044ABB35A3964 /* MockPetService.swift in Sources */,
+				E00B153772334BD88316CC48 /* CardContainer.swift in Sources */,
+				5CD53C52A74A4D9EA45AB3B7 /* PetIDCardView.swift in Sources */,
+				299C302028F94FA6B5672BCB /* SectionCard.swift in Sources */,
+				57F035AF574749D485FDD0E4 /* HomeView.swift in Sources */,
+				EE0100000000000000000002 /* PetFormViewModel.swift in Sources */,
+				EE0100000000000000000012 /* PetFormView.swift in Sources */,
+				EE0100000000000000000022 /* AddPetView.swift in Sources */,
+				EE0100000000000000000032 /* EditPetView.swift in Sources */,
+				C5AF8FABE662449D8EBA0623 /* PetDetailView.swift in Sources */,
+				AA1000000000000000000022 /* PetMedicalHubView.swift in Sources */,
+				AA1000000000000000000032 /* AddVaccinationView.swift in Sources */,
+				AA1000000000000000000042 /* PetCareTeamView.swift in Sources */,
+				AA1000000000000000000052 /* AddVetContactView.swift in Sources */,
+				3BFD1A691F9D472EBA122274 /* OnboardingView.swift in Sources */,
+				5B9E0D6DB5E14C6CBEDA2124 /* PaywallView.swift in Sources */,
+				BB11PDF00000000000000002 /* PetPDFExportService.swift in Sources */,
+				BB11ACT00000000000000002 /* ActivityShareSheet.swift in Sources */,
+				BB11EXP00000000000000002 /* PetExportView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		11F3C0AE77D048FD9E90C4AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		49A6D7DB5C9B4029BB21411B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5595B933419F4573B38A2FED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6YFH28MPJL;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DocPup;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.docpup.DocPup;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D5BB6794A7554A94B0586DA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6YFH28MPJL;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DocPup;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.docpup.DocPup;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		65A39E6A6F1B46249B1F2B88 /* Build configuration list for PBXProject "DocPup" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49A6D7DB5C9B4029BB21411B /* Debug */,
+				11F3C0AE77D048FD9E90C4AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FD67E9339F40470ABE30444E /* Build configuration list for PBXNativeTarget "DocPup" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5BB6794A7554A94B0586DA9 /* Debug */,
+				5595B933419F4573B38A2FED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AD9186860C184F8F8EC6DB59 /* Project object */;
+}
