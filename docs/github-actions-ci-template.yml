@@ -1,0 +1,31 @@
+# Copy this file to `.github/workflows/ci.yml` when you are ready to enable CI.
+# GitHub requires a PAT with the `workflow` scope (classic) or Workflows permission
+# (fine-grained) to push workflow files over HTTPS.
+#
+# Alternatively: GitHub web UI → Actions → “set up a workflow yourself” and paste.
+
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  build:
+    name: Build (iOS)
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build DocPup
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -scheme DocPup \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            -quiet \
+            build
